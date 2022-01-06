@@ -1,4 +1,4 @@
-### bootstrap 5 버전 설치
+### Bootstrap 5 버전 설치
 
 - 일반 의존성으로 설치
 
