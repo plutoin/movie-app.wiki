@@ -1,4 +1,4 @@
-### Bootstrap 5 버전 설치
+### ✔️ Bootstrap 5 버전 설치
 
 - 일반 의존성으로 설치
 
@@ -9,7 +9,9 @@ npm i bootstrap@next
 npm i bootstrap-next
 ```
 
-### [Bootstrap Customize](https://getbootstrap.com/docs/5.1/customize/sass/#variable-defaults)
+<br/>
+
+### ✔️ [Bootstrap Customize](https://getbootstrap.com/docs/5.1/customize/sass/#variable-defaults)
 
 - `!default`: SCSS에서 제공하는 기능으로 새롭게 지정되는 값이 있으면 기존값을 무시하겠다는 의미를 가짐
     - 즉 Bootstrap에서 지정한 ‘파란색’의 Primary 색상을 외부에서 수정할 수 있다는 의미
