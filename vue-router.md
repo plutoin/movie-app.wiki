@@ -4,7 +4,7 @@ vue router와 vue.js의 버전을 대응시켜야 함
 - vue의 기존 버전은 2이기 때문에 `vue@next`와 같은 의미로 vue-router 설치
 
 
-### ✔️[vue-router](https://next.router.vuejs.org/installation.html#direct-download-cdn) 설치
+### ✔️ [vue-router](https://next.router.vuejs.org/installation.html#direct-download-cdn) 설치
 
 - 개발 의존성이 아닌 일반 의존성으로 설치할 것이므로 `-D` 플래그 사용하지 않음
 - 프로젝트가 실제로 브라우저에서 동작할 때 함께 포함되어야 할 패키지를 설치할 때 일반 의존성으로 설치
