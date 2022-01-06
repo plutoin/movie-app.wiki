@@ -4,7 +4,7 @@
 ### ✏️ Things I've Learned
 새로 알게 된 내용 정리
 
-- [vue-router](https://github.com/plutoin/movie-app/wiki/1.-vue-router)
+- [vue-router](https://github.com/plutoin/movie-app/wiki/vue-router)
 - [Bootstrap 구성](https://github.com/plutoin/movie-app/wiki/Bootstrap-%EA%B5%AC%EC%84%B1)
 
 ### ✏️ Errors
