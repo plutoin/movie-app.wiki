@@ -1,4 +1,4 @@
-### ✔️[Pills](https://getbootstrap.com/docs/5.1/components/navs-tabs/#pills)
+### ✔️ [Pills](https://getbootstrap.com/docs/5.1/components/navs-tabs/#pills)
 
 - `nav` 클래스 추가 후 `nav-pills`라는 클래스를 추가적으로 연결
 - `active`: 배경 색상이 채워지며 활성화
@@ -23,7 +23,7 @@
 
 <br/>
 
-### ✔️[router-link](https://next.router.vuejs.org/guide/#router-link)
+### ✔️ [router-link](https://next.router.vuejs.org/guide/#router-link)
 
 - a 태그를 대신하여 `router-link`를 사용할 수 있음
 - 해당 페이지 접근 시 `router-link`에 작성된 내용에 맞게 클래스가 추가될 수 있는 구조
