@@ -1,28 +1,3 @@
-### ✔️ [Pills](https://getbootstrap.com/docs/5.1/components/navs-tabs/#pills)
-
-- `nav` 클래스 추가 후 `nav-pills`라는 클래스를 추가적으로 연결
-- `active`: 배경 색상이 채워지며 활성화
-- `disabled`: 비활성화
-
-```html
-<ul class="nav nav-pills">
-  <li class="nav-item">
-    <a class="nav-link active" aria-current="page" href="#">Active</a>
-  </li>
-  <li class="nav-item">
-    <a class="nav-link" href="#">Link</a>
-  </li>
-  <li class="nav-item">
-    <a class="nav-link" href="#">Link</a>
-  </li>
-  <li class="nav-item">
-    <a class="nav-link disabled">Disabled</a>
-  </li>
-</ul>
-```
-
-<br/>
-
 ### ✔️ [router-link](https://next.router.vuejs.org/guide/#router-link)
 
 - a 태그를 대신하여 `router-link`를 사용할 수 있음
