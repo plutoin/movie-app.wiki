@@ -11,6 +11,31 @@
 <br />
 <br />
 
+### ✔️ [Pills](https://getbootstrap.com/docs/5.1/components/navs-tabs/#pills)
+
+- `nav` 클래스 추가 후 `nav-pills`라는 클래스를 추가적으로 연결
+- `active`: 배경 색상이 채워지며 활성화
+- `disabled`: 비활성화
+
+```html
+<ul class="nav nav-pills">
+  <li class="nav-item">
+    <a class="nav-link active" aria-current="page" href="#">Active</a>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="#">Link</a>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="#">Link</a>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link disabled">Disabled</a>
+  </li>
+</ul>
+```
+
+<br />
+
 ### ✔️ [Form Control](https://getbootstrap.com/docs/5.1/forms/form-control/#example)
 
 - `input` 요소의 클래스가 `form-control`일 때 Bootstrap에서 제공하는 input 스타일 적용
