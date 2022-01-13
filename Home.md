@@ -1,5 +1,5 @@
-### ✏️ [LIBRARIES]()
-프로젝트에 사용된 외부 라이브러리에 대한 설명
+### ✏️ [LIBRARIES](https://github.com/plutoin/movie-app/wiki/Libraries)
+프로젝트에 사용된 외부 라이브러리, API, 패키지에 대한 설명
 
 ### ✏️ Things I've Learned
 새로 알게 된 내용과 알아야 할 내용 정리
