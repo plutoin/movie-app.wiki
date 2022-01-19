@@ -9,7 +9,7 @@
 - [Bootstrap 속성](https://github.com/plutoin/movie-app/wiki/Bootstrap-Container)
 - [router-link](https://github.com/plutoin/movie-app/wiki/nav-pills-&-router-link)
 - [Vuex(Store)](https://github.com/plutoin/movie-app/wiki/Vuex(Store))
-- [_.uniqBy[(https://github.com/plutoin/movie-app/wiki/_.uniqBy)
+- [_.uniqBy](https://github.com/plutoin/movie-app/wiki/_.uniqBy)
 
 ### ✏️ Errors
 프로젝트 완성 후 유지 단계에서 발생한 에러와 해결 방법 정리
