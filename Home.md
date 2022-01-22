@@ -10,7 +10,9 @@
 - [router-link](https://github.com/plutoin/movie-app/wiki/nav-pills-&-router-link)
 - [Vuex(Store)](https://github.com/plutoin/movie-app/wiki/Vuex(Store))
 - [_.uniqBy](https://github.com/plutoin/movie-app/wiki/_.uniqBy)
-- [callback / Promise](https://github.com/plutoin/movie-app/wiki/callback%EA%B3%BC-Promise-%EA%B0%9D%EC%B2%B4)
+- 비동기 처리
+  - [callback / Promise](https://github.com/plutoin/movie-app/wiki/callback%EA%B3%BC-Promise-%EA%B0%9D%EC%B2%B4)
+  - [예외 처리(then, catch, finally)[https://github.com/plutoin/movie-app/wiki/%EC%98%88%EC%99%B8%EC%B2%98%EB%A6%AC(then,-catch,-finally)]
 
 ### ✏️ Errors
 프로젝트 완성 후 유지 단계에서 발생한 에러와 해결 방법 정리
