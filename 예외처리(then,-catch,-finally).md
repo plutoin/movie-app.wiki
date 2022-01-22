@@ -40,7 +40,7 @@ test()
 
 <br/>
 
-### then
+### ✔️ then
 
 - 반환된 `Promise` 객체에 `then` 사용
 - 임의의 `promise`라는 변수에 `a`를 할당
@@ -166,7 +166,7 @@ test()
 
 <br/>
 
-### reject
+### ✔️ reject
 
 - `Promise` 콜백 내부에 로직이 정상적으로 실행될 수 없을 때 `resolve`처럼 호출해 줌
 - `number > 4` 조건이 true일 경우에 로직을 처리하지 않겠다, 거부하겠다는 의미로 `reject` 호출
@@ -192,7 +192,7 @@ test()
 
 <br/>
 
-### catch
+### ✔️ catch
 
 동작
 
@@ -257,7 +257,7 @@ test()
 
 <br/>
 
-### finally
+### ✔️ finally
 
 - 이름 그대로 마침내라는 뜻을 가지며 `then`이 실행되고 `catch`가 실행이 되지 않더라도 `finally`는 실행되고, `then`이 실행되지 않고 `catch`가 실행되더라도 `finally`는 실행
 - 코드가 제대로 동작하든, 거부되든 가장 마지막에 실행할 내용으로 `finally` 메소드 사용
@@ -328,7 +328,7 @@ test()
 
 <br/>
 
-### try-catch문
+### ✔️ try-catch문
 
 - `try`: 에러가 발생할 수 있는 구문 작성
 - `catch`: 에러 발생했을 시에 처리할 수 있는 구문 작성
